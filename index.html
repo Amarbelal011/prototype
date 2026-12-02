@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام إعلانات شاشات المطاعم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="screen" class="tv" aria-live="polite">
+  <section id="slide" class="slide"></section>
+  <div id="dots" class="dots"></div>
+  <div id="bar" class="bar"></div>
+  <div id="net" class="net">متصل</div>
+  <button id="toggle" class="gear" type="button" aria-label="لوحة التحكم">⚙</button>
+  <div class="credit">By Ammar Belal</div>
+</main>
+
+<aside id="panel" class="panel" hidden>
+  <div class="panel-head">
+    <h1>لوحة التحكم</h1>
+    <button id="close" type="button">إغلاق</button>
+  </div>
+  <p class="hint">اختر الفترة أو اتركها تلقائي حسب ساعة الجهاز. التعديلات تُحفظ على هذا الجهاز.</p>
+  <div class="seg" id="period-seg"></div>
+  <div id="editor"></div>
+  <div class="panel-actions">
+    <button id="export" type="button">نسخ الإعلانات كملف JSON</button>
+    <button id="reset" type="button">رجوع للإعلانات الأصلية</button>
+  </div>
+  <textarea id="json" rows="6" readonly hidden></textarea>
+  <h2>سجل العرض</h2>
+  <ul id="log" class="log"></ul>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>
