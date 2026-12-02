@@ -1,0 +1,17 @@
+{
+  "morning": [
+    { "name": "كرواسون بالزبدة وكابتشينو", "price": 24, "image": "images/morning.jpg" },
+    { "name": "بان كيك بالتوت والعسل", "price": 32, "image": "images/pancakes.jpg" },
+    { "name": "شكشوكة بالبيض", "price": 28, "image": "images/shakshuka.jpg" }
+  ],
+  "lunch": [
+    { "name": "دجاج مشوي مع أرز بالزعفران", "price": 46, "image": "images/lunch.jpg" },
+    { "name": "برجر لحم مع بطاطس", "price": 38, "image": "images/burger.jpg" },
+    { "name": "باستا كريمي بالدجاج", "price": 42, "image": "images/pasta.jpg" }
+  ],
+  "evening": [
+    { "name": "كنافة بالفستق مع شاي", "price": 29, "image": "images/evening.jpg" },
+    { "name": "قهوة تركية مع كيك الشوكولاتة", "price": 26, "image": "images/dessert.jpg" },
+    { "name": "بيتزا مارجريتا", "price": 44, "image": "images/pizza.jpg" }
+  ]
+}
